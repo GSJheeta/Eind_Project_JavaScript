@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yahtzee</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Yahtzee</h1>
+
+    <div class="dice-grid">
+      <div class="die" id="die1">0</div>
+      <div class="die" id="die2">0</div>
+      <div class="die" id="die3">0</div>
+      <div class="die" id="die4">0</div>
+      <div class="die" id="die5">0</div>
+    </div>
+
+    <button id="roll-button">Rol die</button>
+
+    <div class="scoreboard">
+      <h2>Scoreboard</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Categorie</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ones</td>
+            <td id="ones">-</td>
+          </tr>
+          <tr>
+            <td>Twos</td>
+            <td id="twos">-</td>
+          </tr>
+          <tr>
+            <td>Threes</td>
+            <td id="threes">-</td>
+          </tr>
+          <tr>
+            <td>Fours</td>
+            <td id="fours">-</td>
+          </tr>
+          <tr>
+            <td>Fives</td>
+            <td id="fives">-</td>
+          </tr>
+          <tr>
+            <td>Sixes</td>
+            <td id="sixes">-</td>
+          </tr>
+          <tr>
+            <td>3 of a kind</td>
+            <td id="3 of a kind">-</td>
+          </tr>
+          <tr>
+            <td>4 of a kind</td>
+            <td id="4 of a kind">-</td>
+          </tr>
+          <tr>
+            <td>full house</td>
+            <td id="full house">-</td>
+          </tr>
+          <tr>
+            <td>Yahtzee</td>
+            <td id="yahtzee">-</td>
+          </tr>
+          <tr>
+            <td>grand total</td>
+            <td id="grand total">-</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

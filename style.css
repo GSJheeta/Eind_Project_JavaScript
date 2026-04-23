@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 50px;
+  color: #333;
+}
+
+.dice-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 100px);
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  width: max-content;
+}
+
+.die {
+  width: 100px;
+  height: 100px;
+  background-color: #fff;
+  border: 2px solid #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.die.locked {
+  background-color: #ddd;
+  border-color: #999;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+button:disabled {
+  background-color: #a5a5a5;
+  cursor: not-allowed;
+}
+
+.scoreboard {
+  width: 80%;
+  margin: 30px auto;
+  text-align: left;
+}
+
+.scoreboard table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.scoreboard th,
+.scoreboard td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.scoreboard th {
+  background-color: #ff0000;
+  color: white;
+}
+
+.scoreboard tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.scoreboard tr:hover {
+  background-color: #ddd;
+}
+
+.scoreboard td {
+  cursor: pointer;
+}
